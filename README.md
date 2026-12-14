@@ -1,13 +1,8 @@
-  GNU nano 9.2                                 README.md                                  Modified
+DevOps Learning
 
+A structured repository documenting my hands-on DevOps training with CoderCo, covering Linux administration, shell scripting, and infrastructure automation.
 
+Repository Structure
 
-
-
-# DevOps Learning: Linux
-
-OverTheWire Bandit walkthroughs for Linux study, completed as part of my DevOps training with CoderCo.
-
-## Contents
-
-- **Levels 1-20:** Challenges presented with my solutions (commands used). Passwords are omitted.
+• Linux: OverTheWire Bandit walkthroughs (Levels 1–20) with solutions.
+• Bash Scripting: Practical shell scripting exercises covering arithmetic, file automation, permission checks, and backups.
