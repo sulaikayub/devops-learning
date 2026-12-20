@@ -21,7 +21,7 @@ if [[ -f "$file" ]]; then
 
 	if [[ -x "$file" ]]; then
 		echo "✓ '$file' is executable."
-	else 
+	else
 		echo "✗ '$file' is not executable."
 	fi
 

@@ -5,7 +5,7 @@ backup_dir="backup_$(date +%Y-%m-%d_%H-%M)"
 read -p "Enter source directory: " directory
 
 if [[ ! -d "$directory" ]]; then
-	
+
 	echo "Directory doesn't exist"
 	exit 1
 fi
